@@ -4,7 +4,7 @@ from telegram.ext import (
     MessageHandler, ContextTypes, filters
 )
 
-BOT_TOKEN = "YOUR_BOT_TOKEN"
+BOT_TOKEN = "8274019377:AAFZIAwthQ6bViqRE8Vrh-31lM3s5_vRPFg"
 GROUP_LINK = "https://t.me/YourGroup"
 CHANNEL_LINK = "https://t.me/YourChannel"
 
